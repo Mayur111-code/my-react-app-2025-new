@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "userName": "mayur borse",
+      "userEmail": "mayurborse7440@gmail.com",
+      "userPassword": "123456789",
+      "id": 1
+    },
+    {
+      "userName": "mayur borse",
+      "userEmail": "mayurborse@gmail.com",
+      "userPassword": "12345",
+      "id": 2
+    }
+  ]
+}
